@@ -1,4 +1,4 @@
-# QuantDinger Web API (OpenAPI)
+# ResearchAgent Web API (OpenAPI)
 
 Human-facing REST API specification generated from **flask-smorest** (`app/openapi/`).
 

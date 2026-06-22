@@ -15,7 +15,7 @@ AI Research Agent Platform 是一个基于多智能体架构的 AI 协作研究�
 - **可扩展工具链**：通过 MCP 协议集成外部工具，Agent 可调用 25+ 研究工具
 - **安全分级权限**：R/W/B/C/T 五级权限控制，确保 Agent 操作安全可控
 
-> 本项目 fork 自 [QuantDinger](https://github.com/brokermr810/QuantDinger)，在其优秀的量化交易基础设施基础上，聚焦 AI Agent 协作研究场景的产品化改造。
+> 本项目 fork 自 [ResearchAgent](https://github.com/brokermr810/ResearchAgent)，在其优秀的量化交易基础设施基础上，聚焦 AI Agent 协作研究场景的产品化改造。
 
 ---
 

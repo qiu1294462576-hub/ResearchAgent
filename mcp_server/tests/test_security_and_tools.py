@@ -44,7 +44,7 @@ def test_update_strategy_blocks_running_without_trade_scope(fresh_module):
 
 
 def test_indicator_code_size_rejected_in_mcp(monkeypatch, fresh_module):
-    from quantdinger_mcp import security as sec
+    from researchagent_mcp import security as sec
 
     huge = "x" * (sec.MAX_INDICATOR_CODE_BYTES + 1)
     with pytest.raises(ValueError, match="KiB"):
@@ -52,7 +52,7 @@ def test_indicator_code_size_rejected_in_mcp(monkeypatch, fresh_module):
 
 
 def test_parse_sse_chunk():
-    from quantdinger_mcp.security import parse_sse_chunk
+    from researchagent_mcp.security import parse_sse_chunk
 
     text = (
         'event: snapshot\n'
